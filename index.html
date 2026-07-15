@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sophie Lantrel — Fondatrice d'Atelier des Douceurs</title>
+<meta name="description" content="Sophie Lantrel, passionnée de pâtisserie maison et fondatrice du blog Atelier des Douceurs.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fdfaf6;
+    --fg: #2a211b;
+    --muted: #6b5d51;
+    --accent: #c2703d;
+    --card: #ffffff;
+    --border: #ece2d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17120e;
+      --fg: #f5efe8;
+      --muted: #b7a998;
+      --accent: #e3946a;
+      --card: #211a15;
+      --border: #362c24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+  }
+  header img {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid var(--border);
+  }
+  h1 {
+    font-size: 1.5rem;
+    margin: 0 0 0.15rem;
+  }
+  .role {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+  h2 {
+    font-size: 1.05rem;
+    margin: 0 0 0.6rem;
+  }
+  p { margin: 0 0 0.9rem; }
+  p:last-child { margin-bottom: 0; }
+  blockquote {
+    margin: 0 0 0.9rem;
+    padding-left: 0.9rem;
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    font-style: italic;
+  }
+  a.site-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  a.site-link:hover { text-decoration: underline; }
+  footer {
+    margin-top: 2rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="sophie-lantrel.webp" alt="Photo de Sophie Lantrel">
+    <div>
+      <h1>Sophie Lantrel</h1>
+      <p class="role">Fondatrice d'Atelier des Douceurs — pâtisserie maison</p>
+    </div>
+  </header>
+
+  <div class="card">
+    <h2>Mon parcours</h2>
+    <p>Après dix ans passés dans la communication d'une grande enseigne de distribution, j'ai décidé à 29 ans de tout plaquer pour me consacrer à ma vraie passion : la pâtisserie maison et l'art de recevoir. Originaire de Lyon, installée aujourd'hui en région parisienne, je partage depuis 2020 mes recettes, mes coups de cœur et mes découvertes gourmandes.</p>
+    <blockquote>« Je ne suis pas cheffe, je suis curieuse. Ce blog, c'est mon carnet de cuisine — celui que j'aurais voulu trouver quand j'ai commencé. »</blockquote>
+    <p>Quand je ne teste pas une nouvelle recette de financiers ou de tarte au citron, je chine dans les brocantes à la recherche de vaisselle vintage, ou je pars explorer les marchés gourmands de France.</p>
+  </div>
+
+  <div class="card">
+    <h2>Atelier des Douceurs</h2>
+    <p>Ici, pas de recettes impossibles ni d'ingrédients introuvables. Je mise sur le fait-maison accessible, les produits de saison et les petits producteurs que j'aime mettre en lumière.</p>
+    <p><a class="site-link" href="https://www.atelier-des-douceurs.fr">→ atelier-des-douceurs.fr</a></p>
+  </div>
+
+  <footer>
+    &copy; Sophie Lantrel
+  </footer>
+
+</div>
+</body>
+</html>
