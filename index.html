@@ -7,86 +7,101 @@
 <meta name="description" content="Sophie Lantrel, ancienne communicante reconvertie à la pâtisserie maison, fondatrice d'Atelier des Douceurs depuis 2020.">
 <style>
   body {
-    max-width: 36rem;
-    margin: 4rem auto;
-    padding: 0 1.25rem 3rem;
-    font: 17px/1.7 Georgia, "Times New Roman", serif;
-    color: #262019;
-    background: #fdfaf6;
+    margin: 0;
+    min-height: 100vh;
+    background-color: #fffdf7;
+    background-image:
+      repeating-linear-gradient(to bottom, transparent 0 1.55rem, #e6dcc4 1.55rem 1.6rem),
+      linear-gradient(to right, transparent 0 3.4rem, #d98a7a 3.4rem 3.46rem, transparent 3.46rem 100%);
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3b2a1d;
   }
-  figure {
-    margin: 0 0 1.5rem;
-    float: left;
-    margin-right: 1.25rem;
+  .page {
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 3rem 4.6rem;
+    position: relative;
   }
-  figure img {
-    width: 96px;
-    height: 96px;
+  .polaroid {
+    float: right;
+    width: 130px;
+    margin: -0.5rem -0.5rem 1rem 1.5rem;
+    background: #fff;
+    padding: 8px 8px 24px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+    transform: rotate(4deg);
+    position: relative;
+  }
+  .polaroid img {
+    width: 114px;
+    height: 114px;
     object-fit: cover;
-    border-radius: 4px;
+    display: block;
   }
-  figcaption {
-    display: none;
+  .tape {
+    position: absolute;
+    width: 46px;
+    height: 16px;
+    background: rgba(255,225,140,0.75);
+    border: 1px solid rgba(190,165,100,0.5);
   }
+  .tape-g { top: -9px; left: -12px; transform: rotate(-28deg); }
+  .tape-d { top: -9px; right: -12px; transform: rotate(24deg); }
   h1 {
-    font-size: 1.4rem;
+    font-family: "Segoe Script", "Bradley Hand", "Brush Script MT", cursive;
     font-weight: normal;
-    letter-spacing: 0.02em;
-    margin: 0.3rem 0 0.1rem;
-  }
-  p.intro {
-    margin: 0 0 1.5rem;
-    color: #6b5d51;
-    font-style: italic;
-    font-size: 0.95rem;
-  }
-  p {
-    margin: 0 0 1.1rem;
-  }
-  p.aparte {
-    padding: 0.2rem 0 0.2rem 1rem;
-    border-left: 2px solid #c2703d;
-    font-style: italic;
-    color: #4a3f36;
-  }
-  hr {
-    border: none;
-    border-top: 1px solid #ece2d6;
-    margin: 2rem 0 1.5rem;
-  }
-  a {
+    font-size: 2.3rem;
     color: #a8622f;
+    margin: 1.5rem 0 0.1rem;
   }
-  .lien-site {
-    font-weight: bold;
+  .sous-titre {
+    font-style: italic;
+    color: #6b5140;
+    margin: 0 0 1.6rem;
   }
-  small {
-    color: #8a7c6e;
+  p.texte {
+    margin: 0 0 1.1rem;
+    line-height: 1.7;
   }
+  .postit {
+    clear: both;
+    background: #fff3b8;
+    border: 1px solid #e2d489;
+    padding: 0.9rem 1.1rem;
+    margin: 1.6rem 1rem 1.6rem 0;
+    transform: rotate(-1.5deg);
+    box-shadow: 2px 3px 7px rgba(0,0,0,0.12);
+    font-style: italic;
+    color: #4a3f2f;
+  }
+  a { color: #a8622f; }
+  .lien { font-weight: bold; }
+  .signature { color: #8a7566; font-size: 0.85rem; }
 </style>
 </head>
 <body>
+<div class="page">
 
-<figure>
-  <img src="sophie-lantrel.webp" alt="Photo de Sophie Lantrel">
-  <figcaption>Sophie Lantrel</figcaption>
-</figure>
+  <div class="polaroid">
+    <span class="tape tape-g"></span>
+    <span class="tape tape-d"></span>
+    <img src="sophie-lantrel.webp" alt="Photo de Sophie Lantrel">
+  </div>
 
-<h1>Sophie Lantrel</h1>
-<p class="intro">Pâtisserie maison — fondatrice d'Atelier des Douceurs</p>
+  <h1>Sophie Lantrel</h1>
+  <p class="sous-titre">Pâtisserie maison — fondatrice d'Atelier des Douceurs</p>
 
-<p>Originaire de Lyon et installée depuis plusieurs années en région parisienne, j'ai passé dix ans dans la communication d'une grande enseigne de distribution avant de tout reprendre à zéro à 29 ans. La pâtisserie était jusque-là un plaisir du dimanche ; elle est devenue mon métier et mon quotidien.</p>
+  <p class="texte">Originaire de Lyon et installée depuis plusieurs années en région parisienne, j'ai passé dix ans dans la communication d'une grande enseigne de distribution avant de tout reprendre à zéro à 29 ans. La pâtisserie était jusque-là un plaisir du dimanche ; elle est devenue mon métier et mon quotidien.</p>
 
-<p>Depuis 2020, je partage sur <a href="https://www.atelier-des-douceurs.fr">Atelier des Douceurs</a> les recettes que je teste réellement dans ma cuisine — financiers, tartes, entremets — avec un principe simple : pas d'ingrédients introuvables, pas de matériel de professionnel, juste du fait-maison qui fonctionne pour de vrai.</p>
+  <p class="texte">Depuis 2020, je partage sur <a href="https://www.atelier-des-douceurs.fr">Atelier des Douceurs</a> les recettes que je teste réellement dans ma cuisine — financiers, tartes, entremets — avec un principe simple : pas d'ingrédients introuvables, pas de matériel de professionnel, juste du fait-maison qui fonctionne pour de vrai.</p>
 
-<p class="aparte">Je ne suis pas cheffe pâtissière, je suis curieuse. Ce blog, c'est le carnet de cuisine que j'aurais aimé trouver en commençant.</p>
+  <div class="postit">Je ne suis pas cheffe pâtissière, je suis curieuse. Ce blog, c'est le carnet de cuisine que j'aurais aimé trouver en commençant.</div>
 
-<p>Je travaille en priorité les produits de saison et j'aime mettre en avant les petits producteurs que je croise sur les marchés gourmands. Quand je ne suis pas devant le four, je chine de la vaisselle vintage dans les brocantes — une autre façon de nourrir les recettes, à travers les objets qui les accompagnent.</p>
+  <p class="texte">Je travaille en priorité les produits de saison et j'aime mettre en avant les petits producteurs que je croise sur les marchés gourmands. Quand je ne suis pas devant le four, je chine de la vaisselle vintage dans les brocantes — une autre façon de nourrir les recettes, à travers les objets qui les accompagnent.</p>
 
-<hr>
+  <p class="lien"><a href="https://www.atelier-des-douceurs.fr">→ atelier-des-douceurs.fr</a></p>
+  <p class="signature">&copy; Sophie Lantrel</p>
 
-<p><a class="lien-site" href="https://www.atelier-des-douceurs.fr">→ atelier-des-douceurs.fr</a></p>
-<p><small>&copy; Sophie Lantrel</small></p>
-
+</div>
 </body>
 </html>
